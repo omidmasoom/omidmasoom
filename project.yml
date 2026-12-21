@@ -1,0 +1,49 @@
+name: AIEngineerAcademy
+options:
+  bundleIdPrefix: com.omidmasoom
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  AIEngineerAcademy:
+    type: application
+    platform: iOS
+    sources:
+      - path: AIEngineerAcademy
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.omidmasoom.AIEngineerAcademy
+        PRODUCT_NAME: AIEngineerAcademy
+        INFOPLIST_FILE: AIEngineerAcademy/Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: AI Engineer
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+  AIEngineerAcademyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - AIEngineerAcademyTests
+    dependencies:
+      - target: AIEngineerAcademy
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.omidmasoom.AIEngineerAcademyTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/AIEngineerAcademy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AIEngineerAcademy"
+        BUNDLE_LOADER: "$(TEST_HOST)"
