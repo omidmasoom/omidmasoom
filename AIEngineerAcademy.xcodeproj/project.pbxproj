@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04995D4C138B261802F73330 /* CurriculumStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81E09F83505BF611E38C584 /* CurriculumStore.swift */; };
+		0E1EAC0CEB2DDD8677763CF2 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244FBE9763BCC533EABA816A /* HomeView.swift */; };
+		26EA5C4945D9BD9DEB931EEE /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F8154EC9AE7406B934EE470 /* ProfileView.swift */; };
+		390C1A202D5EC457C2AFA956 /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CC66BF5CAC0AC7EA1A0AF96 /* ProgressStore.swift */; };
+		3A821FC4712E6ECDE6B1A847 /* AIEngineerAcademyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 222A9236E4CBC51D37349457 /* AIEngineerAcademyApp.swift */; };
+		5858A513B62051442349C2F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CC66CD351C8108FCC3918326 /* Assets.xcassets */; };
+		79DA0BA986E694EFB929394A /* QuizScoringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFC64269DFCF7D0D64D71941 /* QuizScoringTests.swift */; };
+		8A78FE42AA791F86907A4B88 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6105C883EFDF883A630F837F /* Theme.swift */; };
+		8EAD0235470D374DF233A8B3 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42162A5126DA3C71CD900D8F /* Models.swift */; };
+		AE70308E4A5D16E94AD48B25 /* curriculum.json in Resources */ = {isa = PBXBuildFile; fileRef = 105F372FF291BC8967C6CF53 /* curriculum.json */; };
+		BCF3BA108070407EE621DA51 /* PathView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E5F8907A249047EDC40E2A /* PathView.swift */; };
+		C60C7F20207F8A74DA1C000F /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C50BB666CF2DA2D5DABD949 /* QuizView.swift */; };
+		C85CD43372E3A415F141964E /* LessonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C73AD55ECC3C4A0E395DC9 /* LessonView.swift */; };
+		DDD519DC8C27F53C735C3528 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8547070283B0524038FD3F19 /* RootView.swift */; };
+		E87121B765D1876CFD361EF5 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A40F16262893415D86C2A1 /* ReviewView.swift */; };
+		EE48385412AAE42E22F18B6C /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFCD933A1C6DF396329BB2F0 /* OnboardingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8E81F2AA5E9BF2A8B8CA2905 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AB6125F950626793FBAE6DBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 52E78B05B5F10576B0848504;
+			remoteInfo = AIEngineerAcademy;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		105F372FF291BC8967C6CF53 /* curriculum.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = curriculum.json; sourceTree = "<group>"; };
+		222A9236E4CBC51D37349457 /* AIEngineerAcademyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIEngineerAcademyApp.swift; sourceTree = "<group>"; };
+		244FBE9763BCC533EABA816A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		3CC66BF5CAC0AC7EA1A0AF96 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		42162A5126DA3C71CD900D8F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		51A40F16262893415D86C2A1 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		6105C883EFDF883A630F837F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8547070283B0524038FD3F19 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		8C50BB666CF2DA2D5DABD949 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		9486C948BF45BA2C682CF009 /* AIEngineerAcademyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AIEngineerAcademyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F8154EC9AE7406B934EE470 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A9E5F8907A249047EDC40E2A /* PathView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathView.swift; sourceTree = "<group>"; };
+		C2C73AD55ECC3C4A0E395DC9 /* LessonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonView.swift; sourceTree = "<group>"; };
+		CC66CD351C8108FCC3918326 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CC956034697D8C6A291CE27F /* AIEngineerAcademy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AIEngineerAcademy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFCD933A1C6DF396329BB2F0 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		E81E09F83505BF611E38C584 /* CurriculumStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurriculumStore.swift; sourceTree = "<group>"; };
+		FFC64269DFCF7D0D64D71941 /* QuizScoringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizScoringTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		17A4136F34E53B268CC9D42F /* AIEngineerAcademy */ = {
+			isa = PBXGroup;
+			children = (
+				222A9236E4CBC51D37349457 /* AIEngineerAcademyApp.swift */,
+				CC66CD351C8108FCC3918326 /* Assets.xcassets */,
+				4A6D293C5D05B258424E4739 /* Data */,
+				A4CF60D99F5A1E9F7F00AA8C /* Models */,
+				EF0E2584D3473D62A59DEF01 /* Persistence */,
+				3A9680CA344916AB508B80A4 /* Theme */,
+				EE7DF64A78D5992C332CDFF5 /* Views */,
+			);
+			path = AIEngineerAcademy;
+			sourceTree = "<group>";
+		};
+		204A77E3290F0C17D5C77255 = {
+			isa = PBXGroup;
+			children = (
+				17A4136F34E53B268CC9D42F /* AIEngineerAcademy */,
+				43A2AE82529852CF01D925E2 /* AIEngineerAcademyTests */,
+				CD6522265A6791B5AAB5AA73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A9680CA344916AB508B80A4 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				6105C883EFDF883A630F837F /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		43A2AE82529852CF01D925E2 /* AIEngineerAcademyTests */ = {
+			isa = PBXGroup;
+			children = (
+				FFC64269DFCF7D0D64D71941 /* QuizScoringTests.swift */,
+			);
+			path = AIEngineerAcademyTests;
+			sourceTree = "<group>";
+		};
+		4A6D293C5D05B258424E4739 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				105F372FF291BC8967C6CF53 /* curriculum.json */,
+				E81E09F83505BF611E38C584 /* CurriculumStore.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		A4CF60D99F5A1E9F7F00AA8C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				42162A5126DA3C71CD900D8F /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CD6522265A6791B5AAB5AA73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC956034697D8C6A291CE27F /* AIEngineerAcademy.app */,
+				9486C948BF45BA2C682CF009 /* AIEngineerAcademyTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EE7DF64A78D5992C332CDFF5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				244FBE9763BCC533EABA816A /* HomeView.swift */,
+				C2C73AD55ECC3C4A0E395DC9 /* LessonView.swift */,
+				DFCD933A1C6DF396329BB2F0 /* OnboardingView.swift */,
+				A9E5F8907A249047EDC40E2A /* PathView.swift */,
+				9F8154EC9AE7406B934EE470 /* ProfileView.swift */,
+				8C50BB666CF2DA2D5DABD949 /* QuizView.swift */,
+				51A40F16262893415D86C2A1 /* ReviewView.swift */,
+				8547070283B0524038FD3F19 /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EF0E2584D3473D62A59DEF01 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				3CC66BF5CAC0AC7EA1A0AF96 /* ProgressStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		15FD72EA6F48BEF91DC893A4 /* AIEngineerAcademyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 961A79E1347F51CE9A8B063B /* Build configuration list for PBXNativeTarget "AIEngineerAcademyTests" */;
+			buildPhases = (
+				9B1EBDB92AD1C47AD480F5CF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BECC8B43B5220EE657253661 /* PBXTargetDependency */,
+			);
+			name = AIEngineerAcademyTests;
+			packageProductDependencies = (
+			);
+			productName = AIEngineerAcademyTests;
+			productReference = 9486C948BF45BA2C682CF009 /* AIEngineerAcademyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		52E78B05B5F10576B0848504 /* AIEngineerAcademy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9E554E0B95F62B4426B8ED6 /* Build configuration list for PBXNativeTarget "AIEngineerAcademy" */;
+			buildPhases = (
+				0DE33E8F517CC550F55BC343 /* Sources */,
+				2D4B94248C7750E8E457B1A0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIEngineerAcademy;
+			packageProductDependencies = (
+			);
+			productName = AIEngineerAcademy;
+			productReference = CC956034697D8C6A291CE27F /* AIEngineerAcademy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AB6125F950626793FBAE6DBB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 121198B99B2E7812C5B155E7 /* Build configuration list for PBXProject "AIEngineerAcademy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 204A77E3290F0C17D5C77255;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CD6522265A6791B5AAB5AA73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				52E78B05B5F10576B0848504 /* AIEngineerAcademy */,
+				15FD72EA6F48BEF91DC893A4 /* AIEngineerAcademyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2D4B94248C7750E8E457B1A0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5858A513B62051442349C2F8 /* Assets.xcassets in Resources */,
+				AE70308E4A5D16E94AD48B25 /* curriculum.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0DE33E8F517CC550F55BC343 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A821FC4712E6ECDE6B1A847 /* AIEngineerAcademyApp.swift in Sources */,
+				04995D4C138B261802F73330 /* CurriculumStore.swift in Sources */,
+				0E1EAC0CEB2DDD8677763CF2 /* HomeView.swift in Sources */,
+				C85CD43372E3A415F141964E /* LessonView.swift in Sources */,
+				8EAD0235470D374DF233A8B3 /* Models.swift in Sources */,
+				EE48385412AAE42E22F18B6C /* OnboardingView.swift in Sources */,
+				BCF3BA108070407EE621DA51 /* PathView.swift in Sources */,
+				26EA5C4945D9BD9DEB931EEE /* ProfileView.swift in Sources */,
+				390C1A202D5EC457C2AFA956 /* ProgressStore.swift in Sources */,
+				C60C7F20207F8A74DA1C000F /* QuizView.swift in Sources */,
+				E87121B765D1876CFD361EF5 /* ReviewView.swift in Sources */,
+				DDD519DC8C27F53C735C3528 /* RootView.swift in Sources */,
+				8A78FE42AA791F86907A4B88 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9B1EBDB92AD1C47AD480F5CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79DA0BA986E694EFB929394A /* QuizScoringTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BECC8B43B5220EE657253661 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 52E78B05B5F10576B0848504 /* AIEngineerAcademy */;
+			targetProxy = 8E81F2AA5E9BF2A8B8CA2905 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1069F141B345BA89DE387053 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		18067A7B21BC84EB4516623A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.omidmasoom.AIEngineerAcademyTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIEngineerAcademy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AIEngineerAcademy";
+			};
+			name = Debug;
+		};
+		41C2E1E4FFE41D1A0378BA01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AIEngineerAcademy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Engineer";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omidmasoom.AIEngineerAcademy;
+				PRODUCT_NAME = AIEngineerAcademy;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		59EDF8F4F47179BDB0ECECE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A256F27D17E4F04E9F1C2D96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AIEngineerAcademy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Engineer";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omidmasoom.AIEngineerAcademy;
+				PRODUCT_NAME = AIEngineerAcademy;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F1710D54589F857DB7111E5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.omidmasoom.AIEngineerAcademyTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIEngineerAcademy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AIEngineerAcademy";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		121198B99B2E7812C5B155E7 /* Build configuration list for PBXProject "AIEngineerAcademy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1069F141B345BA89DE387053 /* Debug */,
+				59EDF8F4F47179BDB0ECECE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		961A79E1347F51CE9A8B063B /* Build configuration list for PBXNativeTarget "AIEngineerAcademyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18067A7B21BC84EB4516623A /* Debug */,
+				F1710D54589F857DB7111E5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D9E554E0B95F62B4426B8ED6 /* Build configuration list for PBXNativeTarget "AIEngineerAcademy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41C2E1E4FFE41D1A0378BA01 /* Debug */,
+				A256F27D17E4F04E9F1C2D96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AB6125F950626793FBAE6DBB /* Project object */;
+}
